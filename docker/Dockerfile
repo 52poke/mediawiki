@@ -1,6 +1,6 @@
-FROM php:8.3.36-fpm
+FROM php:8.3.38-fpm
 
-RUN php -r 'exit(PHP_VERSION === "8.3.36" ? 0 : 1);' \
+RUN php -r 'exit(PHP_VERSION === "8.3.38" ? 0 : 1);' \
 	&& php-fpm --version
 
 RUN apt-get update && apt-get install -y supervisor poolcounter zip imagemagick nginx git jq \
